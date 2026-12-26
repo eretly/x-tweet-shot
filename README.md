@@ -6,6 +6,7 @@
 > **Note:** Interface and docs are in Russian. It works fine on any locale if you match your menu text in `CFG.shareRe` / `CFG.moreRe` (PRs with translations are welcome).
 
 ---
+<img width="745" height="320" alt="image" src="https://github.com/user-attachments/assets/074bbed7-d694-4cf1-9b48-ed7c6545ab25" />
 
 ## Установка (30 секунд)
 
