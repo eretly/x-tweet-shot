@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "X — Скриншот поста",
+  "version": "1.5.4",
+  "description": "Пункт «Скриншот поста» в меню поста: настоящий снимок поста в PNG и в буфер обмена.",
+  "permissions": [
+    "clipboardWrite",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
